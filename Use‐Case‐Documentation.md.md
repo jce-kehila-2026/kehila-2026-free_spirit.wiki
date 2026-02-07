@@ -60,21 +60,38 @@
 
 ## 3. Creating a New Contact (Interested)
 
-**Name:** 
+**Name:** Creating a New Contact (Interested)
 
-**Brief Description:** 
+**Brief Description:** This use case allows managers to create a ticket with the details of the customer who is interested in the Free Spirit program.
 
-**Actors:** 
+**Actors:** Manager, Database
 
-**Preconditions:**
+**Preconditions:** The manager is logged in with administrative 
 
-**Basic Flow:** 
+**Basic Flow:** 1. The administrator requests to create a new customer card
+2. The system displays fields to fill in for the customer's details:
+- Full name
+- Phone number
+- Email
+- Age
+- Country of residence
+- Address
+- Parents' phone number
+- The program to which he is associated
+- More details that we will find out with FREE SPIRIT ...
+3. The administrator clicks "Finish"
+4. The system adds the customer and his details to the DATABASE
+5. The system displays a confirmation message that the customer was successfully added
+
 
 **Alternate Flow:** 
+* **Saving as a Draft:** In step 3, the administrator can choose to save the card as a draft
+The system will save the data in the database and display the card in red
 
-**Exception Flow:** 
+**Exception Flow:** In step 3, if there are empty mandatory fields, the system displays a warning message and requires the manager's approval to save the card
+Database Connection Error: If the database fails at step 6, the System tells the Manager the save failed and the use case ends.
 
-**Post Conditions:** 
+**Post Conditions:** The customer card has been successfully updated in the database in the conditions
 #
 
 ## 4. Creating and Managing Client (Registration Process)
