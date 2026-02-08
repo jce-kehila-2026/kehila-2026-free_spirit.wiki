@@ -107,7 +107,7 @@ Interested customer data is available in creating a customer card and scheduling
 
 ## 4. Creating and Managing Client (Registration Process)
 
-**Name:** Creating a New Contact (Interested)
+**Name:** Creating and Managing Client (Registration Process)
 
 **Brief Description:** This use case allows managers to create a ticket with the details of the customer who is interested in the Free Spirit program.
 
@@ -149,7 +149,7 @@ Database Connection Error: If the database fails at step 6, the System tells the
 
 ## 5. Notifications and Events to Calendar and Mail
 
-**Name:** 
+**Name:** Notifications and Events to Calendar and Mail
 
 **Brief Description:** This use case ensures that all stakeholders are consistently reminded of upcoming events. The system manages events (created manually or automatically), synchronizes them with personal calendars, and sends recurring notifications at predefined intervals. The system also handles priority levels to determine notification frequency and urgency.
 
