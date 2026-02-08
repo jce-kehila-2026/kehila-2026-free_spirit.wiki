@@ -107,7 +107,6 @@ Interested customer data is available in creating a customer card and scheduling
 
 ## 4. Creating and Managing Client (Registration Process)
 
-**Name:** 
 **Name:** Creating a New Contact (Interested)
 
 **Brief Description:** This use case allows managers to create a ticket with the details of the customer who is interested in the Free Spirit program.
@@ -152,16 +151,31 @@ Database Connection Error: If the database fails at step 6, the System tells the
 
 **Name:** 
 
-**Brief Description:** 
+**Brief Description:** This use case ensures that all stakeholders are consistently reminded of upcoming events. The system manages events (created manually or automatically), synchronizes them with personal calendars, and sends recurring notifications at predefined intervals. The system also handles priority levels to determine notification frequency and urgency.
 
-**Actors:** 
+**Actors:** Manager, Client, Database, Calendar, Mail
 
 **Preconditions:**
+* An event exists in the system (created manually or automatically).
+* Notification intervals and priority levels are defined in the system settings.
 
 **Basic Flow:** 
+1. The System identifies an upcoming event that requires tracking. 
+2. The System retrieves the Priority Level assigned to the event (e.g., High, Medium, Low). 
+3. The System synchronizes the event details with the personal Calendars of the relevant Managers and Clients. 
+4. The System’s scheduler monitors the timeline and triggers notifications based on the event's priority. 
+5. When a reminder threshold is reached, the System sends a notification via Mail or SMS .
+6. The System updates the Database to log the specific reminder sent.
 
 **Alternate Flow:** 
+* High-Priority Handling: If an event is marked as "High Priority," the System increases the frequency of reminders (e.g., daily reminders during the final week) and prevents the user from silencing these specific notifications.
+* Schedule Adjustment: If an event date or priority is modified, the System updates the Calendar entries and recalculates the scheduled intervals for future reminders.
 
 **Exception Flow:** 
+* Notification Failure: If a reminder fails to send, the System attempts an immediate retry for High-Priority events and logs the incident for the Manager.
+* Missing Contact Data: If the System cannot find a valid email/calendar link, it generates an internal alert for the Manager to update the contact details.
 
 **Post Conditions:** 
+* Stakeholders receive timely and recurring reminders tailored to the event's urgency.
+* Personal calendars remain synchronized with the most up-to-date event information.
+* A complete history of reminders and priority changes is maintained in the system.
