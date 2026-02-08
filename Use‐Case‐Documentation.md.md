@@ -41,22 +41,35 @@
 
 ## 2. Login
 
-**Name:** 
+**Name:** Login
 
-**Brief Description:** 
+**Brief Description:** This use case describes how a user (Manager or Client) authenticates themselves to the system to gain access to their respective features and data.
 
-**Actors:** 
+**Actors:** Manager, Client, Database
 
 **Preconditions:**
+* The user has an active account in the system.
+* The user is on the login page.
 
 **Basic Flow:** 
+1. User enters their credentials (email/username and password).
+2. User clicks the "Login" button. 
+3. System sends the credentials to the Database for validation. 
+4. Database validates the credentials and returns the user's role (Manager or Client). 
+5. System identifies the user role.
+6. System redirects the user to the appropriate interface (Admin Dashboard for Managers or Personal Area for Clients).
 
 **Alternate Flow:** 
+* Remember Me: At step 2, the user can select the "Remember Me" option to maintain an active session for future visits.
+* Password Recovery: At step 1, the user can select "Forgot Password" to initiate a reset process via the Mail actor.
 
 **Exception Flow:** 
+* Invalid Credentials: At step 4, if the credentials do not match, the system displays an error message and prompts the user to try again.
+* Account Locked: If there are too many failed login attempts, the System informs the user that the account is temporarily locked for security reasons.
+* Database Connection Error: If the database fails at step 3, the System notifies the user that the service is temporarily unavailable.
 
 **Post Conditions:** 
-#
+* The user is successfully authenticated and authorized to access specific system features based on their role.
 
 ## 3. Creating a New Contact (Interested)
 
