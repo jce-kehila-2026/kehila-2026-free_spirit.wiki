@@ -173,7 +173,7 @@
 
 #
 
-## 7. Statistics and Reports
+## 6. Statistics and Reports
 
 **Name:** Statistics and Reports
 
