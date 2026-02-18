@@ -170,3 +170,39 @@
 
 **Post Conditions:** 
 * Stakeholders have updated calendar entries and the Database contains a complete log of all reminders and priority changes.
+
+#
+
+## 7. Statistics and Reports
+
+**Name:** Statistics and Reports
+
+**Brief Description:** This use case allows the Manager to generate visual reports and statistical summaries based on program registrations, client demographics, and lead conversion rates to support data-driven decision-making.
+
+**Actors:** Manager (Primary), Database (Secondary)
+
+**Preconditions:** The Manager is successfully logged into the system and has administrative permissions.
+
+**Basic Flow:** 
+1. Manager navigates to the "Reports & Analytics" section.
+2. System displays a dashboard with preset summary statistics (e.g., total active clients, most popular programs).
+3. Manager selects a specific report type (e.g., Registration Trends, Demographic Breakdown, or Lead Conversion).
+4. Manager defines filters for the report (e.g., date range, specific program, or geographic location).
+5. Manager requests to generate the report.
+6. System retrieves the relevant data from the Database.
+7. System processes the data and displays it in a visual format (charts, tables, or graphs).
+8. The use case ends.
+
+**Alternate Flow:** 
+* **Export Data: At step 7, the Manager can choose to "Export as PDF/CSV." The System generates a downloadable file containing the report data.
+* **Print Report: At step 7, the Manager can select "Print," and the System formats the dashboard for a physical printout.
+
+**Exception Flow:** 
+* **No Data Found:** At step 6, if no records match the selected filters, the System displays a message: "No data available for the selected criteria" and returns to step 4.
+* **Database Timeout:** If the query is too complex or the database fails at step 6, the System notifies the Manager that the report generation failed and suggests narrowing the date range.
+
+**Post Conditions:** 
+* The Manager views the requested analytical data.
+* The system logs the generation of the report for audit purposes.
+
+#
