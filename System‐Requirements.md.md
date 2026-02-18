@@ -20,7 +20,7 @@
 
 **Languages:** The entire user interface must be able to switch between Hebrew and English instantly.
 
----------new requirments-------
+---------new requirments -------
 
 **Compatibility:** The system will be fully functional on all major web browsers (Chrome, Edge, Safari) and screen sizes.
 
