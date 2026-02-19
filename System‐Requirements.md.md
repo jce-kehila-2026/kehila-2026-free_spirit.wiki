@@ -10,7 +10,7 @@
 ***
 
 ## Non-Functional Requirements
-**Usability:** A non-technical user can complete a participant registration in under 3 minutes without needing a manual.
+**Usability:** A non-technical user can complete a participant registration in under 5 minutes without needing a manual.
 
 **Speed:** The system must load search results and participant files in 2 seconds or less.
 
