@@ -3,7 +3,8 @@
 * **Secondary:** Database, Calendar, Mail
 
 # Use-Case UML
-<img width="448" height="380" alt="image" src="https://github.com/user-attachments/assets/09fd18e3-c3ea-47a8-af6f-2d6c5e9cb5e8" />
+<img width="700" height="703" alt="image" src="https://github.com/user-attachments/assets/d40ee3d8-3f88-4a52-9e1c-a51860df3d0d" />
+
 
 # Use-Case Templates
 
