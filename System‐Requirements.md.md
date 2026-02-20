@@ -19,11 +19,3 @@
 **Uptime:** The system must be available 99.9% of the time to ensure reminders and syncs are never missed.
 
 **Languages:** The entire user interface must be able to switch between Hebrew and English instantly.
-
----------new requirments -------
-
-**Compatibility:** The system will be fully functional on all major web browsers (Chrome, Edge, Safari) and screen sizes.
-
-**Maintainability:** The system will follow a modular architecture, making it easy to update or add new features without affecting existing modules.
-
-**Reliability (Backup):** The system's database will be backed up daily to ensure data recovery in case of a critical failure.
