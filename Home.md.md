@@ -15,10 +15,10 @@
 Just Started
 
 ## Key Features
-* Feature1
-* Feature2
-* Feature3
-* Feature4
+* Participant record management (create, view, update, delete)
+* Automated scheduling with Google Calendar and Gmail sync
+* Program track organization (e.g., Gap Year, Summer journeys)
+* Instant Hebrew and English interface toggling
 
 ## Getting Started
 1. Check the [[Project Overview]] for background information
