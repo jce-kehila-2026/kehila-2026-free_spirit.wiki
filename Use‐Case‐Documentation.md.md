@@ -195,8 +195,8 @@
 8. The use case ends.
 
 **Alternate Flow:** 
-* **Export Data: At step 7, the Manager can choose to "Export as PDF/CSV." The System generates a downloadable file containing the report data.
-* **Print Report: At step 7, the Manager can select "Print," and the System formats the dashboard for a physical printout.
+* **Export Data:** At step 7, the Manager can choose to "Export as PDF/CSV." The System generates a downloadable file containing the report data.
+* **Print Report:** At step 7, the Manager can select "Print," and the System formats the dashboard for a physical printout.
 
 **Exception Flow:** 
 * **No Data Found:** At step 6, if no records match the selected filters, the System displays a message: "No data available for the selected criteria" and returns to step 4.
