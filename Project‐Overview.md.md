@@ -13,9 +13,14 @@ The NGO currently relies on manual tracking methods. This system centralizes dat
 Managing participant records, scheduling events, syncing calendars, and generating basic enrollment reports.
 
 ### In Scope
+* Role-based manager permissions
+* Generation of basic enrollment statistics and reports
 
 ### Out of Scope
+* Payment processing and financial tracking
 
 ## Target Users
+* Free Spirit Managers
 
 ## Timeline
+* Academic semester
