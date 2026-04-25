@@ -31,6 +31,7 @@ Key Components:
 ---
 
 # Free Spirit Database Schema (NoSQL)
+<img width="1368" height="800" alt="DB Design" src="https://github.com/user-attachments/assets/6678a877-f205-45a1-b778-a6a5f627986a" />
 
 ## 1. Core User Data
 
