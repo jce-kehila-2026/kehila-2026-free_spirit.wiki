@@ -21,7 +21,8 @@ Key Components:
 * **Collections:** program_templates, contacts, clients, accounts, financial_aid_applications, program, medical_profiles, client_documents, time_line, audit_logs, scheduled_actions, events_and_notification
 > The Data Layer stores and retrieves all system data and manages media uploads.
 ---
-<img width="883" height="800" alt="Architecture" src="https://github.com/user-attachments/assets/efbdddcd-0213-4a98-8c7f-bef9a9eb7135" />
+<img width="800" height="813" alt="Architecture" src="https://github.com/user-attachments/assets/e95c36b2-5b77-41f2-97ca-2173ba20e49c" />
+
 
 
 
