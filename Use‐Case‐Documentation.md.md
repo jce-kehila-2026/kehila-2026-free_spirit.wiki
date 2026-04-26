@@ -112,7 +112,7 @@
 
 **Brief Description:** This use case allows managers to organize the programs offered by Free Spirit, ensuring data is available for registration and reports.
 
-**Actors:** Manager (Primary), Database (Secondary)
+**Actors:** Manager , Database 
 
 **Preconditions:** The manager is successfully logged into the system and has administrative permissions.
 
@@ -139,28 +139,34 @@
 
 #
 
-## 5. Create events
+## 5. Create Events
 
-**Name:** Create events
+**Name:** Create Events
 
-**Short description:** Administrators will be able to create programs with program details and images
+**Short Description:** Admins will be able to schedule a meeting with registrants and it will be added to the calendar
 
-**Factors:** Administrator, Database
+**Factors:** Admin, Database, Calendar.
 
 **Prerequisites:**
-Administrator is logged in
+Admin and Client are registered
 
-**Basic flow:**
-1. Administrator clicks "Add program"
-2. Administrator adds the program details in the writing fields
-3. Administrator clicks "Finish"
-4. Program details are saved in DATA BASE
+**Basic Process:**
+1. Admin clicks "Schedule Meeting"
+2. Fills in the meeting details in the text fields
+3. Fills in the meeting time in the text fields
+4. Admin clicks "Finish"
+5. The meeting details are updated in the calendar and saved in the database
 
-**Alternative flow:**
+**Alternate flow:**
+* High priority handling: If an event is marked as "high priority", the system increases the frequency of reminders.
+* Schedule adjustment: If an event's date or priority changes, the system updates the calendar entries and recalculates the scheduled intervals for future reminders.
 
 **Exception flow:**
-* Failure message: If saving to DATA BASE fails in step 4, the details remain written on the screen and an error message is output.
+* Message failure: If a reminder fails, the system retries and logs the event for the administrator.
+* Missing contact details: If no valid email or calendar link is found, the system alerts the administrator to update the details and the use case ends.
 
+**Publication Terms:**
+* Stakeholders have updated the calendar entries and the database contains a full log of all reminders and priority changes.
 
 
 ## 6. Automatic  Notifications to Calender Mail & Site
