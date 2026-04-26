@@ -7,40 +7,7 @@
 
 # Use-Case Templates
 
-## 1. Manage Programs
-
-**Name:** Manage Programs
-
-**Brief Description:** This use case allows managers to organize the programs offered by Free Spirit, ensuring data is available for registration and reports.
-
-**Actors:** Manager (Primary), Database (Secondary)
-
-**Preconditions:** The manager is successfully logged into the system and has administrative permissions.
-
-**Basic Flow:** 
-1. Manager requests to view the list of programs.
-2. System displays all existing active and archived programs.
-3. Manager selects to duplicate/edit an existing program or create a new one.
-4. Manager enters or modifies the program details, such as dates, titles, and descriptions.
-5. Manager submits the changes to the system.
-6. System validates the data and updates the database.
-7. System displays a confirmation message that the program is saved.
-8. The use case ends.
-
-**Alternate Flow:** 
-* **Saving as a Draft:** At step 5, the Manager can choose "Save as Draft" instead. The System saves the progress to the database but does not mark it as active.
-
-**Exception Flow:** 
-* **Missing Information:** If required fields are empty at step 6, the System shows an error and goes back to step 4.
-* **Database Connection Error:** If the database fails at step 6, the System notifies the Manager that the save failed and the use case ends.
-
-**Post Conditions:** 
-* The program information is successfully stored in the Database.
-* The updated program data is available for Client Registration and Reports.
-
-#
-
-## 2. Login
+## 1. Login
 
 **Name:** Login
 
@@ -74,9 +41,9 @@
 
 #
 
-## 3. Creating a New Contact (Interested)
+## 2. Create a new interested customer
 
-**Name:** Create a New Contact
+**Name:** Create a new interested customer
 
 **Brief Description:** This use case allows a Manager to record the details of a potential client who is interested in Free Spirit programs but has not yet registered.
 
@@ -106,7 +73,7 @@
 
 #
 
-## 4. Creating and Managing Client (Registration Process)
+## 3. Creating and Managing Client (Registration Process)
 
 **Name:** Create and Manage Client
 
@@ -139,41 +106,104 @@
 
 #
 
-## 5. Notifications and Events to Calendar and Mail
+## 4. Manage Programs
 
-**Name:** Notifications and Events
+**Name:** Manage Programs
 
-**Brief Description:** This use case ensures that stakeholders are reminded of upcoming events. The System manages event data, syncs with personal calendars, and sends notifications at predefined intervals.
+**Brief Description:** This use case allows managers to organize the programs offered by Free Spirit, ensuring data is available for registration and reports.
 
-**Actors:** Manager, Client, Database, Calendar, Mail
+**Actors:** Manager (Primary), Database (Secondary)
 
-**Preconditions:**
-* An event exists in the System (created manually or automatically).
-* Notification intervals and priority levels are defined.
+**Preconditions:** The manager is successfully logged into the system and has administrative permissions.
 
 **Basic Flow:** 
-1. System identifies an upcoming event that requires tracking. 
-2. System retrieves the Priority Level assigned to the event from the Database. 
-3. System synchronizes the event details with the personal Calendars of the relevant Managers and Clients. 
-4. System monitors the timeline and triggers notifications based on priority.
-5. When a reminder threshold is reached, the System sends a notification via the Mail actor.
-6. System updates the Database to log the reminder sent.
-7. The use case ends.
+1. Manager requests to view the list of programs.
+2. System displays all existing active and archived programs.
+3. Manager selects to duplicate/edit an existing program or create a new one.
+4. Manager enters or modifies the program details, such as dates, titles, and descriptions.
+5. Manager submits the changes to the system.
+6. System validates the data and updates the database.
+7. System displays a confirmation message that the program is saved.
+8. The use case ends.
 
 **Alternate Flow:** 
-* High-Priority Handling: If an event is marked as "High Priority," the System increases the frequency of reminders.
-* Schedule Adjustment: If an event date or priority is modified, the System updates the Calendar entries and recalculates the scheduled intervals for future reminders.
+* **Saving as a Draft:** At step 5, the Manager can choose "Save as Draft" instead. The System saves the progress to the database but does not mark it as active.
 
 **Exception Flow:** 
-* Notification Failure: If a reminder fails to send, the System attempts a retry and logs the incident for the Manager.
-* Missing Contact Data: If a valid email or calendar link isn't found, the System alerts the Manager to update details and the use case ends.
+* **Missing Information:** If required fields are empty at step 6, the System shows an error and goes back to step 4.
+* **Database Connection Error:** If the database fails at step 6, the System notifies the Manager that the save failed and the use case ends.
 
 **Post Conditions:** 
-* Stakeholders have updated calendar entries and the Database contains a complete log of all reminders and priority changes.
+* The program information is successfully stored in the Database.
+* The updated program data is available for Client Registration and Reports.
 
 #
 
-## 6. Statistics and Reports
+## 5. Create events
+
+**Name:** Create events
+
+**Short description:** Administrators will be able to create programs with program details and images
+
+**Factors:** Administrator, Database
+
+**Prerequisites:**
+Administrator is logged in
+
+**Basic flow:**
+1. Administrator clicks "Add program"
+2. Administrator adds the program details in the writing fields
+3. Administrator clicks "Finish"
+4. Program details are saved in DATA BASE
+
+**Alternative flow:**
+
+**Exception flow:**
+* Failure message: If saving to DATA BASE fails in step 4, the details remain written on the screen and an error message is output.
+
+
+
+## 6. Automatic  Notifications to Calender Mail & Site
+
+**Name:** Automatic  Notifications to Calender Mail & Site
+
+**Short Description:** This use case ensures that stakeholders are reminded of upcoming events. The system manages event data, synchronizes with personal calendars, and sends notifications at predefined intervals.
+
+**Factors:** Administrator, Client, Database, Calendar, Email
+
+**Prerequisites:**
+* An event exists in the system (manually or automatically created).
+* Notification intervals and priority levels are defined.
+
+**Basic Process:**
+1. The system identifies an upcoming event that requires follow-up.
+
+2. The system retrieves the priority level assigned to the event from the database.
+
+3. The system synchronizes the event details with the personal calendars of the relevant administrators and clients.
+
+4. The system tracks the timeline and triggers notifications based on priority.
+
+5. When the reminder threshold is reached, the system sends a message through the mail agent.
+
+6. The system updates the database to record the reminder that was sent.
+
+7. The use case ends.
+
+**Alternate flow:**
+* High priority handling: If an event is marked as "high priority", the system increases the frequency of reminders.
+* Schedule adjustment: If an event's date or priority changes, the system updates the calendar entries and recalculates the scheduled intervals for future reminders.
+
+**Exception flow:**
+* Message failure: If a reminder fails, the system retries and logs the event for the administrator.
+* Missing contact details: If no valid email or calendar link is found, the system alerts the administrator to update the details and the use case ends.
+
+**Publication Terms:**
+* Stakeholders have updated the calendar entries and the database contains a full log of all reminders and priority changes.
+
+#
+
+## 7. Statistics and Reports
 
 **Name:** Statistics and Reports
 
