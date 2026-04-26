@@ -3,8 +3,7 @@
 * **Secondary:** Database, Calendar, Mail
 
 # Use-Case UML
-<img width="700" height="703" alt="image" src="https://github.com/user-attachments/assets/d40ee3d8-3f88-4a52-9e1c-a51860df3d0d" />
-
+<img width="691" height="688" alt="UML עדכני FREE SPIRIT drawio" src="https://github.com/user-attachments/assets/39cb9707-b07a-487b-aa3d-44ff015265c7" />
 
 # Use-Case Templates
 
