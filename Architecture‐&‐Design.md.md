@@ -21,14 +21,8 @@ Key Components:
 * **Collections:** program_templates, contacts, clients, accounts, financial_aid_applications, program, medical_profiles, client_documents, time_line, audit_logs, scheduled_actions, events_and_notification
 > The Data Layer stores and retrieves all system data and manages media uploads.
 ---
-<img width="800" height="813" alt="Architecture" src="https://github.com/user-attachments/assets/e95c36b2-5b77-41f2-97ca-2173ba20e49c" />
-
-
-
-
-
-
+<img width="900" height="981" alt="Architecture" src="https://github.com/user-attachments/assets/2181f180-014f-4223-8987-fb17259f8257" />
 ---
 
 # Free Spirit Database Schema (NoSQL)
-<img width="1758" height="1028" alt="DB Design" src="https://github.com/user-attachments/assets/da42eaa4-4701-4158-959d-570fc4fa5e0d" />
+<img width="1045" height="400" alt="DB Design Diagram" src="https://github.com/user-attachments/assets/e2704aac-84c7-4333-b052-afac906fcaa5" />
