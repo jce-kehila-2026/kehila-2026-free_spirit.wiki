@@ -8,6 +8,7 @@ Key Components:
 ## 2. Application Layer
 Key Components: 
 * **Controllers:** DocumentController, LoginController, UserController, ReportController, ProgramController, EventReminderController, Notification Manager
+* _Fix: **Core Services:** ClientManagementService (handles users, logins, and documents), ProgramSchedulingService (handles programs, templates, and calendar events), NotificationService (handles automatic notifications and reminders)._
 * **Core Components:** InputValidator, API Gateway, ExceptionHandler
 > The Application Layer acts as the communication bridge. It receives requests from the user interface, handles API routing, manages authentication, and coordinates the flow of information.
 
@@ -19,6 +20,7 @@ Key Components:
 ## 4. Data Layer
 Key Components: 
 * **Collections:** program_templates, contacts, clients, accounts, financial_aid_applications, program, medical_profiles, client_documents, time_line, audit_logs, scheduled_actions, events_and_notification
+* _Fix: **Collections:** program_templates, programs, clients, medical_profile, contacts, client_documents, financial_aid_applications, accounts, automatic_notifications, events_
 > The Data Layer stores and retrieves all system data and manages media uploads.
 ---
 <img width="900" height="981" alt="Architecture" src="https://github.com/user-attachments/assets/2181f180-014f-4223-8987-fb17259f8257" />
