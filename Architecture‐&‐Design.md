@@ -9,7 +9,8 @@ Key Components:
 Key Components: 
 
 _To Be Fixed:_
-* **Application Services:** * `ClientManagementService` (handles users, logins, and client documents)
+* **Application Services:**
+    * `ClientManagementService` (handles users, logins, and client documents)
     * `ProgramManagementService` (handles programs, templates, and calendar events)
     * `ReportingAnalyticsService` (handles data processing, report generation, and Monday.com sync)
     * `NotificationService` (handles automatic notifications and periodic reminders)
