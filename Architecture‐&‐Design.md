@@ -2,7 +2,7 @@
 ## 1. Presentation Layer
 Key Components: 
 * **Screens:** Manager Home Screen, Client Home Screen, LoginScreen, Reports Screen, Registration Screen, Program Management Screen, Calendar Screen, Message Inbox Screen
-* **Widgets:** Participant Table Widget, Action Toolbar Widget, User Card Widget, Document Upload Widget, Notification Bell Widget, Navigation Menu Widget, Calendar Grid View
+* **Widgets:** Participant Table Widget, Action Toolbar Widget, Client Card Widget, Document Upload Widget, Notification Bell Widget, Navigation Menu Widget, Calendar Grid View
 > The Presentation Layer manages all user interactions. It displays pages, captures user input, and shows feedback or errors.
 
 ## 2. Application Layer
@@ -30,7 +30,7 @@ Key Components:
 
 > The Data Layer stores and retrieves all system data and manages media uploads.
 ---
-<img width="900" height="976" alt="diagram-export-5-20-2026-1_34_46-PM" src="https://github.com/user-attachments/assets/6ffe0c85-465e-42ba-8527-b0c131d8e415" />
+<img width="850" height="1056" alt="diagram-export-5-20-2026-2_52_33-PM" src="https://github.com/user-attachments/assets/7e5e79e0-47b0-4e83-851a-ed12d3b4eb5c" />
 
 
 # Free Spirit Database Schema (NoSQL)
