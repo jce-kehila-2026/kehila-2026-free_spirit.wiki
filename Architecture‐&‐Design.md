@@ -9,10 +9,10 @@ Key Components:
 Key Components: 
 
 _To Be Fixed:_
-* **Controllers:** DocumentController, LoginController, UserController, ReportController, ProgramController, EventReminderController, Notification Manager
-
-_Fix:_
-*  **Core Services:** ClientManagementService (handles users, logins, and documents), ProgramSchedulingService (handles programs, templates, and calendar events), NotificationService (handles automatic notifications and reminders).
+* **Application Services:** * `ClientManagementService` (handles users, logins, and client documents)
+    * `ProgramManagementService` (handles programs, templates, and calendar events)
+    * `ReportingAnalyticsService` (handles data processing, report generation, and Monday.com sync)
+    * `NotificationService` (handles automatic notifications and periodic reminders)
 * **Core Components:** InputValidator, API Gateway, ExceptionHandler
 
 > The Application Layer acts as the communication bridge. It receives requests from the user interface, handles API routing, manages authentication, and coordinates the flow of information.
