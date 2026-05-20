@@ -5,6 +5,9 @@
 # Use-Case UML
 <img width="691" height="688" alt="UML עדכני FREE SPIRIT drawio" src="https://github.com/user-attachments/assets/39cb9707-b07a-487b-aa3d-44ff015265c7" />
 
+## **Fixed:** 
+<img width="691" height="688" alt="_עותק של UML עדכני FREE SPIRIT_ drawio (1)" src="https://github.com/user-attachments/assets/164f55b7-3a76-422f-b483-13f2945e718d" />
+
 # Use-Case Templates
 
 ## 1. Login
