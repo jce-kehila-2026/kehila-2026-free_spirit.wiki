@@ -8,7 +8,6 @@ Key Components:
 ## 2. Application Layer
 Key Components: 
 
-_To Be Fixed:_
 * **Application Services:**
     * `ClientManagementService` (handles users, logins, and client documents)
     * `ProgramManagementService` (handles programs templates)
@@ -26,13 +25,6 @@ Key Components:
 ## 4. Data Layer
 Key Components: 
 
-_To Be Fixed:_
-* **Collections:** program_templates, contacts, clients, accounts, financial_aid_applications, program, medical_profiles, client_documents, events_and_notification
-
-_Fix_Option_1:_
-* **Collections:** accounts, automatic_notifications, client_documents, clients, contacts, events, financial_aid_applications, medical_profiles, program_templates, programs
-
-_Fix_Option_2:_
 * **Collections:** accounts, automatic_notifications, events, programs, program_templates, clients
   * **Nested inside Clients:** financial_aid_applications, medical_profiles, contacts, client_documents
 
