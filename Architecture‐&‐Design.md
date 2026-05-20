@@ -37,5 +37,5 @@ Key Components:
 <img width="1045" height="400" alt="DB Design Diagram" src="https://github.com/user-attachments/assets/e2704aac-84c7-4333-b052-afac906fcaa5" />
 
 # Free Spirit collections Relationships(NoSQL)
-<img width="775" height="956" alt="Screenshot 2026-05-20 192719" src="https://github.com/user-attachments/assets/97c374e9-c798-4fd7-8af2-4560f1a4ee74" />
+<img width="775" height="949" alt="Screenshot 2026-05-20 192719" src="https://github.com/user-attachments/assets/3f61c7ca-a528-418b-8bed-5baad69c69cd" />
 
