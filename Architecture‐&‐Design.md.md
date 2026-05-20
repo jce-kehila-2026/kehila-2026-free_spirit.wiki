@@ -23,8 +23,7 @@ Key Components:
 * _Fix: **Collections:** program_templates, programs, clients, medical_profile, contacts, client_documents, financial_aid_applications, accounts, automatic_notifications, events_
 > The Data Layer stores and retrieves all system data and manages media uploads.
 ---
-<img width="900" height="981" alt="Architecture" src="https://github.com/user-attachments/assets/2181f180-014f-4223-8987-fb17259f8257" />
----
+<img width="850" height="935" alt="diagram-export-5-20-2026-1_12_46-PM" src="https://github.com/user-attachments/assets/96aed2b1-7027-4cb6-9726-90349a63781f" />
 
 # Free Spirit Database Schema (NoSQL)
 <img width="1045" height="400" alt="DB Design Diagram" src="https://github.com/user-attachments/assets/e2704aac-84c7-4333-b052-afac906fcaa5" />
