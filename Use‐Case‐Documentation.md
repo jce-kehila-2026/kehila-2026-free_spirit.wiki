@@ -44,72 +44,7 @@
 
 #
 
-## 2. Create a new interested customer
-
-**Name:** Create a new interested customer
-
-**Brief Description:** This use case allows a Manager to record the details of a potential client who is interested in Free Spirit programs but has not yet registered.
-
-**Actors:** Manager (Primary), Database (Secondary)
-
-**Preconditions:** The Manager is successfully logged into the system.
-
-**Basic Flow:** 
-1. Manager requests to add a new interested contact.
-2. System prompts for contact details (Full Name, Phone, Email).
-3. Manager enters the required information.
-4. Manager submits the new contact record.
-5. System validates the data and saves it to the Database.
-6. System displays a success message.
-7. The use case ends.
-
-**Alternate Flow:** 
-* **Add to Alerts:** At step 4, the Manager can choose to immediately add the contact to the automated alert schedule before saving.
-
-**Exception Flow:** 
-* **Missing Information:** If required fields are empty at step 5, the System displays an error and returns to step 2.
-* **Database Connection Error:** If the database fails at step 5, the System notifies the Manager that the save failed and the use case ends.
-
-**Post Conditions:** 
-* The interested contact's information is successfully stored in the Data base.
-* The data is available for use in creating a full Client Card or scheduling notifications.
-
-#
-
-## 3. Creating and Managing Client (Registration Process)
-
-**Name:** Create and Manage Client
-
-**Brief Description:** This use case allows a Manager to create a full client record, either by entering new information or by converting an existing "Interested Contact" into a registered participant.
-
-**Actors:** Manager (Primary), Database (Secondary)
-
-**Preconditions:** The Manager is successfully logged into the system.
-
-**Basic Flow:** 
-1. Manager requests to create a new client card.
-2. System prompts to either add a new client or transfer data from an existing "Interested Contact."
-3. If transferring, the System fills in the contact info from the Database automatically.
-4. System prompts for additional registration details (Age, Country, Address, Parent Contact, and Program Track).
-5. Manager enters the required information and submits the form.
-6. System validates the data and updates the Database.
-7. System displays a confirmation message that the client has been successfully added.
-8. The use case ends.
-
-**Alternate Flow:** 
-* **Saving as a Draft:** In step 5, the Manager can choose to save the card as a draft. The System saves the progress to the Database without marking the registration as complete.
-
-**Exception Flow:**
-* **Incomplete Information:** At step 6, if mandatory fields are empty, the System displays a warning and allows the Manager to either provide the data or save it as a draft (returning to step 4).
-* **Database Connection Error:** If the Database fails at step 6, the System notifies the Manager that the save failed and the use case ends.
-
-**Post Conditions:**
-* The client record is successfully stored in the Database.
-* The client is now available for program scheduling and automated reminders.
-
-#
-
-## 2+3 Create and Manage a Customer Record
+## 2. Create and Manage a Customer Record
 
 **Name:** Create and Manage a Customer Record
 
@@ -159,7 +94,7 @@
 
 #
 
-## 4. Manage Programs
+## 3. Manage Programs
 
 **Name:** Manage Programs
 
@@ -192,7 +127,7 @@
 
 #
 
-## 5. Create Events
+## 4. Create Events
 
 **Name:** Create Events
 
@@ -222,7 +157,7 @@ Admin and Client are registered
 * Stakeholders have updated the calendar entries and the database contains a full log of all reminders and priority changes.
 
 
-## 6. Automatic  Notifications to Calender Mail & Site
+## 5. Automatic  Notifications to Calender Mail & Site
 
 **Name:** Automatic  Notifications to Calender Mail & Site
 
@@ -262,7 +197,7 @@ Admin and Client are registered
 
 #
 
-## 7. Statistics and Reports
+## 6. Statistics and Reports
 
 **Name:** Statistics and Reports
 
