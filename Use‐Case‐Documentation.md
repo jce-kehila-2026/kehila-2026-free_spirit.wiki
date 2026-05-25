@@ -113,45 +113,49 @@
 
 **Name:** Create and Manage a Customer Record
 
-**Short Description:** This use case allows a customer to register as an interested party, and an administrator to create or update a customer record in the system. The administrator can create an initial profile for an "Interested Contact" (basic details) or complete a full registration to make them a "Registered Customer".
+**Short Description:** This use case allows a customer to register as an interested party, and an administrator to create or update a customer record in the system. The administrator can create an initial profile for an "interested contact" (basic details) or complete a full registration to make them a "registered customer".
 
-**Actors:** Administrator (Primary), Customer, Database (Secondary)
+**Agents:** Administrator (primary), Customer, Database (secondary)
 
-**Preconditions:** 
-* The administrator is successfully logged into the system. 
-* The customer can express interest without prior registration in the system.
+**Prerequisites:**
+* For Administrator use - The administrator has successfully logged into the system.
+* For Customer use - The customer can express interest without prior registration in the system.
 
-### Basic Flow (Full Registration):
+### Basic Process (Full Registration):
 
-1. The customer requests to register as an interested party / the administrator requests to create an interested party / the administrator requests to create a new customer record.
-2. The system asks for basic contact information (full name, phone, email).
-3. The administrator or customer enters the basic information.
-4.The system displays a success confirmation message to the customer.
-*(The following steps are relevant only to the administrator):*
-4. The system asks whether to save the contact as an "Interested Contact" or continue with a "Full Registration".
-5. The administrator selects "Full Registration".
-6. The system asks for additional registration details (age, country, address, parent contact, and program track).
-7. The administrator enters the required information and submits the form.
-8. The system validates the data and saves the complete record in the database with a status of "Registered Customer".
-9. The system displays a success confirmation message.
-10. The use case ends.
+**For Administrator use -**
+1. Administrator requests to create an interested party / create a new customer record / convert an existing interested contact.
+2. The system requests basic contact information (full name, phone, email).
+3. The administrator enters the basic information.
+4. The system displays a success confirmation message, and asks whether to save the contact as an "Interested Contact" or continue with "Full Registration".
+5. If the administrator selects "Full Registration" then the system requests additional registration information (age, country, address, parent contact and program track).
+6. The administrator enters the required information and submits the form.
+7. The system validates the data and saves the complete record in the database with a status of "Registered Customer".
+8. The system displays a success confirmation message.
+9. The use case ends.
 
-### Alternate Flows:
+**For the Customer use case -**
+1. The customer requests to register.
+2. The system requests basic contact information (full name, phone, email).
+3. The customer enters the basic information.
+4. The system displays a success confirmation message,
 
-* **Save as Interested Contact:** At step 5, the administrator selects to save only as an "Interested Contact". The system skips step 6, saves the basic details in the database (as an interested lead), and proceeds directly to step 9.
-* **Convert an Existing Interested Contact:** At step 1, instead of creating a new record, the administrator selects an existing "Interested Contact" and requests to complete their registration. The system automatically fills in the existing data from the database (skipping steps 2-3) and proceeds directly to step 6.
-* **Add to Alerts:** Before submitting (at step 3 or step 7), the administrator can choose to immediately add the contact to the automated alert schedule before saving.
-* **Save as Draft (During Registration):** At step 7, the administrator can choose to save the card as a draft. The system saves the progress in the database without marking the full registration as complete.
+### Alternative flows:
+
+* **Save as Interested Contact:** In step 4, the manager chooses to save as just an "Interested Contact". The system skips step 5, saves the basic details in the database (as an interested target), and goes directly to step 8.
+* **Convert Existing Interested Contact:** In step 1, instead of creating a new record, the manager selects an existing "Interested Contact" and asks to complete their registration. The system automatically fills in the existing data from the database (skipping steps 2-3) and goes directly to step 6.
+* **Add to Alerts:** Before sending (in step 3 or step 6), the manager can choose to immediately add the contact to the automatic alerts schedule before saving.
+* **Save as Draft (during registration):** In step 6, the manager can choose to save the card as a draft. The system saves the progress in the database without marking the full registration as complete.
 
 ### Exception Flow:
 
-* **Missing/Incomplete Information:** At step 8, if required fields (relative to the selected status - Interested or Registered) are empty, the system displays an error or warning. The system allows the administrator to provide the missing data or save it as a draft (returning to the relevant input step).
-* **Database Connection Error:** If the database fails at step 8, the system informs the administrator that the save failed and the use case ends.
+* **Missing/Incomplete Information:** In step 7, if required fields (relative to the selected status - Interested or Registered) are empty, the system displays an error or warning. The system allows the administrator to provide the missing data or save it as a draft (returning to the relevant input step).
+* **Database Connection Error:** If the database fails in step 7, the system informs the administrator that the save failed and the use case ends.
 
-### Post Conditions:
+### Publishing Terms:
 
-* The customer record (whether as an interested contact, draft, or registered customer) is successfully stored or updated in the database.
-* Customer data is available for use in creating automated alerts, reminders, or scheduling programs, depending on their status.
+* The customer record (whether as an Interested Contact, Draft, or Registered Customer) is successfully stored or updated in the database.
+* The customer data is available for use in creating automated alerts, reminders, or scheduling programs, depending on their status.
 
 #
 
