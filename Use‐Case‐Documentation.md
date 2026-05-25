@@ -3,9 +3,6 @@
 * **Secondary:** Database, Calendar, Mail
 
 # Use-Case UML
-<img width="691" height="688" alt="UML עדכני FREE SPIRIT drawio" src="https://github.com/user-attachments/assets/39cb9707-b07a-487b-aa3d-44ff015265c7" />
-
-## **Fixed:** 
 <img width="691" height="688" alt="_עותק של UML עדכני FREE SPIRIT_ drawio (1)" src="https://github.com/user-attachments/assets/164f55b7-3a76-422f-b483-13f2945e718d" />
 
 # Use-Case Templates
@@ -92,6 +89,44 @@
 * The customer record (whether as an Interested Contact, Draft, or Registered Customer) is successfully stored or updated in the database.
 * The customer data is available for use in creating automated alerts, reminders, or scheduling programs, depending on their status.
 
+#
+## _Edited 2._
+**Name:** Create and Manage Client
+
+**Brief Description:** This use case allows a Manager to create or update a client record (either as an "Interested Contact" or a "Registered Client") from the internal system, and allows a Client to self-register as an "Interested Contact" via the public interface.
+
+**Actors:** Manager (Primary), Client (Primary), Database (Secondary)
+
+**Preconditions:**
+* For Manager: Successfully logged into the management system.
+* For Client: Accessing the public registration page.
+
+**Basic Flow:**
+1. Manager requests to create a new client record.
+2. System prompts for basic contact information (Full Name, Phone, Email).
+3. Manager enters the basic information.
+4. System asks whether to save the contact as an "Interested Contact" or continue with a "Full Registration".
+5. Manager selects "Full Registration".
+6. System prompts for additional registration details (Age, Country, Address, Parent Contact, and Program Track).
+7. Manager enters the required information and submits the form.
+8. System validates the data and saves the complete record in the Database with a status of "Registered Client".
+9. System displays a success confirmation message.
+10. The use case ends.
+
+**Alternate Flow:**
+* **Client Self-Registration:** At step 1, the Client accesses the system instead of the Manager. The System prompts for basic contact information (Step 2). The Client enters the information and submits (Step 3). The System validates, saves the record as an "Interested Contact", displays a success message to the Client, and the use case ends (skipping steps 4-10).
+* **Save as Interested Contact:** At step 5, the Manager selects to save only as an "Interested Contact". The System saves the basic details in the Database (as an interested lead), skips steps 6-8, and proceeds directly to step 9.
+* **Convert an Existing Interested Contact:** At step 1, instead of creating a new record, the Manager selects an existing "Interested Contact" and requests to complete their registration. The System automatically fills in the existing data from the Database, skips steps 2-4, and proceeds directly to step 6.
+* **Add to Alerts:** Before submitting (at step 3 or step 7), the Manager can choose to immediately add the contact to the automated alert schedule before saving.
+* **Save as Draft:** At step 7, the Manager can choose to save the card as a draft. The System saves the progress in the Database without marking the full registration as complete.
+
+**Exception Flow:**
+* **Missing/Incomplete Information:** At step 8 (or Step 3 for Client Self-Registration), if required fields are empty, the System displays an error. The System allows the user to provide the missing data or (for Managers only) save it as a draft, returning to the relevant input step.
+* **Database Connection Error:** If the Database fails during save, the System informs the active user that the save failed and the use case ends.
+
+**Post Conditions:**
+* The client record (whether as an interested contact, draft, or registered client) is successfully stored or updated in the Database.
+* The data is available for use in creating automated alerts, reminders, or scheduling programs.
 #
 
 ## 3. Manage Programs
