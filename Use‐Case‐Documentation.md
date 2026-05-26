@@ -66,7 +66,7 @@
 8. The system displays a success confirmation message.
 9. The use case ends.
 
-**For the Client use case -**
+**For Client use -**
 1. The client requests to register.
 2. The system requests basic contact information (full name, phone, email).
 3. The client enters the basic information.
