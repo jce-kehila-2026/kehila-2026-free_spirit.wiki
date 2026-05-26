@@ -41,35 +41,35 @@
 
 #
 
-## 2. Create and Manage a Customer Record
+## 2. Create and Manage a Client Record
 
-**Name:** Create and Manage a Customer Record
+**Name:** Create and Manage a Client Record
 
-**Short Description:** This use case allows a customer to register as an interested party, and an administrator to create or update a customer record in the system. The administrator can create an initial profile for an "interested contact" (basic details) or complete a full registration to make them a "registered customer".
+**Short Description:** This use case allows a client to register as an interested party, and a manager to create or update a client record in the system. The manager can create an initial profile for an "interested contact" (basic details) or complete a full registration to make them a "registered client".
 
-**Agents:** Administrator (primary), Customer, Database (secondary)
+**Agents:** Manager (primary), Client, Database (secondary)
 
 **Prerequisites:**
-* For Administrator use - The administrator has successfully logged into the system.
-* For Customer use - The customer can express interest without prior registration in the system.
+* For Manager use - The manager has successfully logged into the system.
+* For Client use - The client can express interest without prior registration in the system.
 
 ### Basic Process (Full Registration):
 
-**For Administrator use -**
-1. Administrator requests to create an interested party / create a new customer record / convert an existing interested contact.
+**For Manager use -**
+1. Manager requests to create an interested party / create a new client record / convert an existing interested contact.
 2. The system requests basic contact information (full name, phone, email).
-3. The administrator enters the basic information.
+3. The manager enters the basic information.
 4. The system displays a success confirmation message, and asks whether to save the contact as an "Interested Contact" or continue with "Full Registration".
-5. If the administrator selects "Full Registration" then the system requests additional registration information (age, country, address, parent contact and program track).
-6. The administrator enters the required information and submits the form.
-7. The system validates the data and saves the complete record in the database with a status of "Registered Customer".
+5. If the manager selects "Full Registration" then the system requests additional registration information (age, country, address, parent contact and program track).
+6. The manager enters the required information and submits the form.
+7. The system validates the data and saves the complete record in the database with a status of "Registered Client".
 8. The system displays a success confirmation message.
 9. The use case ends.
 
-**For the Customer use case -**
-1. The customer requests to register.
+**For the Client use case -**
+1. The client requests to register.
 2. The system requests basic contact information (full name, phone, email).
-3. The customer enters the basic information.
+3. The client enters the basic information.
 4. The system displays a success confirmation message,
 
 ### Alternative flows:
@@ -81,15 +81,15 @@
 
 ### Exception Flow:
 
-* **Missing/Incomplete Information:** In step 7, if required fields (relative to the selected status - Interested or Registered) are empty, the system displays an error or warning. The system allows the administrator to provide the missing data or save it as a draft (returning to the relevant input step).
-* **Database Connection Error:** If the database fails in step 7, the system informs the administrator that the save failed and the use case ends.
+* **Missing/Incomplete Information:** In step 7, if required fields (relative to the selected status - Interested or Registered) are empty, the system displays an error or warning. The system allows the manager to provide the missing data or save it as a draft (returning to the relevant input step).
+* **Database Connection Error:** If the database fails in step 7, the system informs the manager that the save failed and the use case ends.
 
 ### Publishing Terms:
 
-* The customer record (whether as an Interested Contact, Draft, or Registered Customer) is successfully stored or updated in the database.
-* The customer data is available for use in creating automated alerts, reminders, or scheduling programs, depending on their status.
-
+* The client record (whether as an Interested Contact, Draft, or Registered Client) is successfully stored or updated in the database.
+* The client data is available for use in creating automated alerts, reminders, or scheduling programs, depending on their status.
 #
+
 ## _Edited 2._
 **Name:** Create and Manage Client
 
