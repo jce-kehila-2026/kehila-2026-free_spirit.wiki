@@ -1,7 +1,7 @@
 ![](https://github.com/elidata-jce/kehila-starter-code/docs/images/coming-soon.png?raw=true)
 
 # Welcome to the Free Spirit Participant Management System. 
-[transfer_document.pdf](https://github.com/user-attachments/files/30563120/default.pdf)
+[User Guide.pdf](https://github.com/user-attachments/files/30563120/default.pdf)
 
 **Organization:** Free Spirit  
 **Team Members:** Leeba Yaffe, Dvir Hada, Noa Sherf, Daniel Ohana
